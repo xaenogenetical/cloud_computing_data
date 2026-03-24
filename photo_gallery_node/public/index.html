@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+	<head>
+		<title>Photo Gallery</title>
+		<link
+			rel="stylesheet"
+			href="style.css"
+		/>
+	</head>
+	<body>
+		<h1>📸 Photo Gallery</h1>
+
+		<div id="auth">
+			<h2>Login / Register</h2>
+			<input
+				id="username"
+				placeholder="Username"
+			/>
+			<input
+				id="password"
+				type="password"
+				placeholder="Password"
+			/>
+			<button onclick="register()">Register</button>
+			<button onclick="login()">Login</button>
+		</div>
+
+		<div
+			id="app"
+			style="display: none"
+		>
+			<h2>Upload Photo</h2>
+			<input
+				type="file"
+				id="photo"
+			/>
+			<button onclick="upload()">Upload</button>
+
+			<h2>Search</h2>
+			<input
+				id="search"
+				placeholder="Search filename"
+			/>
+			<button onclick="search()">Search</button>
+
+			<div id="gallery"></div>
+		</div>
+
+		<script src="app.js"></script>
+	</body>
+</html>
