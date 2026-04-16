@@ -1,11 +1,17 @@
 const mysql = require("mysql2");
 require("dotenv").config();
 
+//console.log("PASS:", process.env.DB_PASS);
+
 const db = mysql.createConnection({
 	host: process.env.DB_HOST,
 	user: process.env.DB_USER,
-	password: process.env.DB_PASS,
+	password: "1yourPassword!",
 	database: process.env.DB_NAME,
+	
+	ssl: {
+		rejectUnauthorized: false
+	}
 });
 
 db.connect((err) => {
